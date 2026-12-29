@@ -11,7 +11,7 @@ The main objective is to transform employee data into meaningful insights that s
 
 ## Dashboard Preview
 
-![Employee HR Analytics Dashboard](Employee-HR-Analytics.png)
+![Employee HR Analytics Dashboard](Employee-HR-Analytics.jpeg)
 
 ## Project Objectives
 
