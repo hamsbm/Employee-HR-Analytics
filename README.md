@@ -9,6 +9,10 @@ The project covers the data analytics process, from data cleaning and preparatio
 
 The main objective is to transform employee data into meaningful insights that support human resources management and data-driven decision-making.
 
+## Dashboard Preview
+
+![Employee HR Analytics Dashboard](Employee-HR-Analytics.png)
+
 ## Project Objectives
 
 - Analyze employee demographics.
